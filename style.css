@@ -1,0 +1,17 @@
+html {
+    background-color: rgb(228, 228, 228);
+}
+
+h1, h2, h3, p  {
+    font-family: sans-serif;
+}
+
+.steps {
+    display: flex;
+    justify-content: space-around;
+}
+
+.steps_info {
+    display: flex;
+    justify-content: space-around;
+}
