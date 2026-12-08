@@ -21,3 +21,17 @@ a {
     color: white;
     padding: 5px 10px;
 }
+
+img {
+    width: 400px;
+}
+
+.images {
+    display: flex;
+    justify-content: space-around;
+}
+
+.parts-detail {
+    display: flex;
+    justify-content: space-around;
+}

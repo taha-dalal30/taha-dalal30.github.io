@@ -11,18 +11,18 @@ function spawnEnemy() {
 
 
 
-  const enemyBlue = {
+  const enemyCar = {
     x: roadPositions[randomRoad] + 25,
     y: -60,
-    speed: random(3, 6),
+    speed: random(10, 12),
     color: random(["blue", "green", "yellow", "orange", "purple"])
   };
 
-  enemies.push(enemyBlue);
+  enemies.push(enemyCar);
 }
 
-let roadPositions = [145, 250, 355];
-let currentroad = 1;
+let roadPositions = [40 ,145, 250, 355, 460];
+let currentroad = 2;
 
 let playerX = 275;
 let playerY = 550;
@@ -38,9 +38,11 @@ function draw() {
 
   noStroke();
   fill("#9b9b9b");
+  rect(40, 0, 100, 700);
   rect(145, 0, 100, 700);
   rect(250, 0, 100, 700);
   rect(355, 0, 100, 700);
+  rect(460, 0, 100, 700);
   fill("#f52222");
   rect(playerX, playerY, 50, 60);
 
@@ -66,7 +68,7 @@ function draw() {
 
 function keyPressed() {
 
-  if (keyCode === 39 && currentroad < 2) {
+  if (keyCode === 39 && currentroad < 4) {
     currentroad++;
   }
 
