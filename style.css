@@ -1,13 +1,23 @@
-h1, h2, h3, p, a, li, ul  {
+h1,
+h2,
+h3,
+p,
+a,
+li,
+ul {
     font-family: sans-serif;
 }
 
-.steps {
+.nav-bar {
+    background-color: #6fa4da;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 15px;
     display: flex;
     justify-content: space-around;
 }
 
-.steps_info {
-    display: flex;
-    justify-content: space-around;
+a {
+    color: white;
+    padding: 5px 10px;
 }
