@@ -15,9 +15,7 @@ ul {
 p {
     max-width: 900px;
 }
-canvas {
-    display: block;
-}
+
 .game {
     display: flex;
     justify-content: center;
@@ -65,10 +63,18 @@ img {
 }
 
 /* Image Layout */
-.images {
+.image-cards {
     display: flex;
-    justify-content: space-around;
+    background-color: aqua;
+    padding: 10px 5px;
+    border-radius: 5px;
 }
+
+.wheel-info {
+ background-color: rgb(255, 0, 179);
+ padding: 10px 5px;
+}
+
 
 .parts-detail {
     display: flex;

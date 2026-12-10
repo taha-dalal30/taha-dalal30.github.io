@@ -53,7 +53,7 @@ function draw() {
   }
   enemySpawn += 1;
 
-  if (enemySpawn > 20) {
+  if (enemySpawn > 15) {
     spawnEnemy();
     enemySpawn = 0;
   }
@@ -63,6 +63,7 @@ function draw() {
       enemies.splice(i, 1);
     }
   }
+  
 
 }
 
