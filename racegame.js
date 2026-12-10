@@ -53,7 +53,7 @@ function draw() {
   }
   enemySpawn += 1;
 
-  if (enemySpawn > 60) {
+  if (enemySpawn > 20) {
     spawnEnemy();
     enemySpawn = 0;
   }

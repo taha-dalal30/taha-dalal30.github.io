@@ -1,21 +1,35 @@
 h1,
 h2,
-h3,
+h3 {
+    font-family: sans-serif;
+    color: #e32636;
+}
+
 p,
-a,
 li,
 ul {
     font-family: sans-serif;
+    color: #ffffff;
 }
 
 .nav-bar {
-    background-color: #6fa4da;
+    background-color: #222222;
+    border-color: #383838;
     font-size: 20px;
     padding: 5px;
     border-radius: 15px;
     display: flex;
     justify-content: space-around;
 }
+
+.nav-bar a {
+    text-decoration: none;
+}
+
+body {
+    background-color: #101010;
+}
+
 
 a {
     color: white;
@@ -26,6 +40,7 @@ img {
     width: 400px;
 }
 
+/* Image Layout */
 .images {
     display: flex;
     justify-content: space-around;
