@@ -66,6 +66,15 @@ img {
     width: 100%;
 }
 
+.driving-sim {
+    width: 500px
+}
+
+.image-credit {
+    color: rgb(185, 185, 185);
+    font-style: italic;
+}
+
 /* Image Layout */
 .part-card {
 
