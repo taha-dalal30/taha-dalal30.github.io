@@ -36,7 +36,11 @@ let gameOver = false;
 function draw() {
 
   if (gameOver) {
-    background(0);
+    fill("#727272d5");
+    rect(90, 270, 420, 165, 15);
+    fill("#9f9f9f");
+    rect(100, 275, 400, 155, 15);
+
     fill("red");
     textSize(50);
     textAlign(CENTER);
