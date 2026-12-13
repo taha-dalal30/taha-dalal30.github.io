@@ -98,11 +98,11 @@ function keyPressed() {
     return;
   }
 
-  if (keyCode === 39 && currentroad < 4) {
+  if ((keyCode === 39 || keyCode === 68) && currentroad < 4) {
     currentroad++;
   }
 
-  if (keyCode === 37 && currentroad > 0) {
+  if ((keyCode === 37 || keyCode === 65) && currentroad > 0) {
     currentroad--;
   }
 
