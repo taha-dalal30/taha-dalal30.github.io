@@ -95,3 +95,8 @@ img {
     flex-direction: row;
     width: 100%
 }
+
+
+.footer {
+    color: rgb(185 185 185);
+}
