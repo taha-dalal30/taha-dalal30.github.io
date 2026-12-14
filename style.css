@@ -91,6 +91,10 @@ img {
     width: 100%
 }
 
+.part-card-info {
+font-size: 17px;
+}
+
 
 .footer {
     color: rgb(185 185 185);

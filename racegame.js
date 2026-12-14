@@ -3,12 +3,9 @@ function setup() {
   spawnEnemy();
 }
 
-
-
 function spawnEnemy() {
 
   let randomRoad = floor(random(roadPositions.length));
-
 
 
   const enemyCar = {
