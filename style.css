@@ -17,7 +17,7 @@ p {
 }
 
 
-
+/* Navigation Bar */
 .nav-bar {
     background-color: #222222;
     border: 2px solid #383838;
@@ -46,32 +46,32 @@ p {
 .nav-bar a:focus-visible {
     outline: 2px solid white;
 }
-
+/*Basic Colors */
 body {
     background-color: #101010;
     color: #ffffff;
 }
 
-
+/* Link */
 a {
     color: #ffffff;
     padding: 5px 10px;
 }
-
+/* Image */
 img {
     width: 100%;
 }
-
+/* Driving Sim Image */
 .driving-sim {
     width: 500px
 }
-
+/* Image Credit */
 .image-credit {
     color: rgb(185, 185, 185);
     font-style: italic;
 }
 
-/* Image Layout */
+/* Image Cards */
 .part-card {
 
     background-color: #222222;
@@ -95,7 +95,7 @@ img {
 font-size: 17px;
 }
 
-
+/* Footer */
 .footer {
     color: rgb(185 185 185);
 }
