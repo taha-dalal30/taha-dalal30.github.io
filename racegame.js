@@ -5,9 +5,10 @@ function setup() {
 
 function spawnEnemy(speed) {
 
+  // choose a random road based on roadpositions array
   let randomRoad = floor(random(roadPositions.length));
 
-
+// spawns enemy car
   const enemyCar = {
     x: roadPositions[randomRoad] + 25,
     y: -60,
@@ -33,6 +34,7 @@ let gameOver = false;
 
 function draw() {
 
+  // game over protocol
   if (gameOver) {
     fill("#151515");
     stroke("#e32636");
@@ -50,7 +52,8 @@ function draw() {
     return;
   }
   background(220);
-
+ 
+// draw roads
   noStroke();
   fill("#9b9b9b");
   rect(40, 0, 100, 700);
@@ -61,11 +64,16 @@ function draw() {
   fill("#f52222");
   rect(playerX, playerY, 50, 60);
 
+  // create enemies
   for (let enemy of enemies) {
     fill(enemy.color);
     rect(enemy.x, enemy.y, 50, 60);
+
+    // move enemy
     enemy.y += enemy.speed;
 
+
+    // collision check
     if (
       playerX < enemy.x + 50 &&
       playerX + 50 > enemy.x &&
@@ -76,19 +84,22 @@ function draw() {
     }
   }
 
+  // score display
   fill("black");
   textSize(25);
   textAlign(LEFT);
   text("Score: " + score, 20, 35);
 
-
+// enemy spawn timer
   enemySpawn += 1;
 
+  // after 15 frames spawn an enemy
   if (enemySpawn > 15) {
     spawnEnemy(random(10, 12));
     enemySpawn = 0;
   }
 
+  // despawn enemies once reach bottom of screen
   for (let i = enemies.length - 1; i >= 0; i--) {
     if (enemies[i].y > 700) {
       score++;
@@ -99,6 +110,8 @@ function draw() {
 
 }
 
+
+// player movement
 function keyPressed() {
 
   if (gameOver) {
@@ -118,6 +131,7 @@ function keyPressed() {
 
 }
 
+// click to play again
 function mousePressed() {
   if (gameOver) {
     gameOver = false;
