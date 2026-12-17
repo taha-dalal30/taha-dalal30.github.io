@@ -1,9 +1,9 @@
 function setup() {
   createCanvas(600, 700);
-  spawnEnemy();
+  spawnEnemy(5);
 }
 
-function spawnEnemy() {
+function spawnEnemy(speed) {
 
   let randomRoad = floor(random(roadPositions.length));
 
@@ -11,7 +11,7 @@ function spawnEnemy() {
   const enemyCar = {
     x: roadPositions[randomRoad] + 25,
     y: -60,
-    speed: random(10, 12),
+    speed: speed,
     color: random(["blue", "green", "yellow", "orange", "purple"])
   };
 
@@ -27,6 +27,7 @@ let playerY = 550;
 let enemies = [];
 let enemySpawn = 0;
 
+let score = 0;
 let gameOver = false;
 
 
@@ -74,15 +75,23 @@ function draw() {
       gameOver = true;
     }
   }
+
+  fill("black");
+  textSize(25);
+  textAlign(LEFT);
+  text("Score: " + score, 20, 35);
+
+
   enemySpawn += 1;
 
   if (enemySpawn > 15) {
-    spawnEnemy();
+    spawnEnemy(random(10, 12));
     enemySpawn = 0;
   }
 
   for (let i = enemies.length - 1; i >= 0; i--) {
     if (enemies[i].y > 700) {
+      score++;
       enemies.splice(i, 1);
     }
   }
@@ -116,5 +125,6 @@ function mousePressed() {
     currentroad = 2;
     enemies = [];
     playerX = 275;
+    score = 0;
   }
 }
