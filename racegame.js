@@ -38,7 +38,6 @@ function draw() {
     strokeWeight(4);
     rect(100, 275, 400, 190, 20);
 
-
     noStroke();
     fill("red");
     textSize(50);
@@ -106,6 +105,7 @@ function keyPressed() {
   }
 
   playerX = roadPositions[currentroad] + 25;
+
 
 }
 
